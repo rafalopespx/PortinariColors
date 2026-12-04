@@ -2,7 +2,7 @@
 
 This is a resubmission of PortinariColors 0.4.0. In this version I have:
 
-* Written the DOI in the Description field as a full https URL,
+* Written the DOI in the README field as a full https URL,
   <https://doi.org/10.1109/TVCG.2009.113>, as requested by Uwe Ligges.
   The previous form, <https://doi:10.1109/TVCG.2009.113>, was malformed.
 
