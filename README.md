@@ -23,8 +23,7 @@ Install the released version from CRAN:
 install.packages("PortinariColors")
 ```
 
-Or the development version from GitHub, which adds the `terra_roxa` and
-`roxa_terra` palettes and `theme_portinari()`:
+Or the development version from GitHub:
 
 ```r
 # install.packages("remotes")
